@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AddCategory, GifGrid } from './components';
+import { FavoritesList } from './components/FavoritesList';
 
 export const GifExpertApp = () => {
     
@@ -30,8 +31,9 @@ export const GifExpertApp = () => {
             }
 
 
-
+            <FavoritesList />
 
         </>
     )
 }
+
